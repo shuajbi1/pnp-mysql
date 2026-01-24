@@ -53,7 +53,7 @@ while ($number <= 10){
 
 $z = 1;
 do {
-    echo ("Numri eshte: $z")."<hr>";
+    echo ("Numri eshte: $z")."<br>";
     $z++;
-} while ($z <= 10);
+} while ($z <= 5);
 ?>
